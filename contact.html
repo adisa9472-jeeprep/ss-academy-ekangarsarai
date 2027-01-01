@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About School | SS Academy Ekangarsarai</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="nav">
+        <a href="index.html" class="logo-box">
+            <img src="logo.jpg" alt="SS Academy Logo">
+            <div class="logo-text">
+                <span class="school-name">SS ACADEMY</span>
+                <span class="school-sub">Ekangarsarai</span>
+            </div>
+        </a>
+
+        <div class="navbar" id="navbar">
+            <a href="index.html">HOME</a>
+            <a href="about.html" class="active">ABOUT SCHOOL</a>
+            <a href="admission.html">ADMISSION</a>
+            <a href="news.html">NEWS & EVENT</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="faculty.html">FACULTY</a>
+        </div>
+
+        <div class="btni">
+            <button class="btn" onclick="window.location.href='admission.html'">Apply Now</button>
+            <p id="menu-toggle"><i class="fa-solid fa-bars"></i></p>
+        </div>
+    </nav>
+
+    <!-- Page Header Banner -->
+    <header class="contact-header">
+        <span class="contact-badge">Get In Touch</span>
+        <h1>Contact Us</h1>
+        <p>Reach Out to SS Academy, Ekangarsarai for Admissions, Office Hours &amp; Campus Visits</p>
+    </header>
+
+    <!-- Main Contact Content -->
+    <section class="contact-section">
+        <!-- Top 3 Info Cards -->
+        <div class="contact-info-grid">
+            <div class="contact-card">
+                <div class="icon-circle"><i class="fa-solid fa-location-dot"></i></div>
+                <h3>School Address</h3>
+                <p>SS Academy, Ekangarsarai<br>Nalanda District, Bihar – 801301</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="icon-circle"><i class="fa-solid fa-phone-volume"></i></div>
+                <h3>Phone &amp; Office Timings</h3>
+                <p>+91 98350-00000 / 06111-000000<br>Mon – Sat: 9:00 AM – 4:00 PM</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="icon-circle"><i class="fa-solid fa-envelope-open-text"></i></div>
+                <h3>Email Support</h3>
+                <p>info@ssacademyekangarsarai.edu.in<br>office@ssacademyekangarsarai.edu.in</p>
+            </div>
+        </div>
+
+        <!-- Bottom 2-Column Form & Google Map -->
+        <div class="contact-main-grid">
+            <!-- Left: Send a Message Form -->
+            <div class="contact-form-box">
+                <h2>Send Us a Message</h2>
+                <p class="form-note">Have a question about admissions or academics? Write to us below.</p>
+
+                <form id="contact-form">
+                    <div class="c-group">
+                        <label for="c-name">Full Name *</label>
+                        <input type="text" id="c-name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="c-row">
+                        <div class="c-group">
+                            <label for="c-phone">Mobile Number *</label>
+                            <input type="tel" id="c-phone" placeholder="10-digit mobile number" maxlength="10" required>
+                        </div>
+
+                        <div class="c-group">
+                            <label for="c-subject">Subject *</label>
+                            <select id="c-subject" required>
+                                <option value="">-- Select Topic --</option>
+                                <option value="Admission Enquiry">Admission Enquiry (Class IX / XI)</option>
+                                <option value="Fee & Scholarship">Fee &amp; Scholarship Details</option>
+                                <option value="TC / Certificates">Transfer Certificate / Documents</option>
+                                <option value="General Query">General Query</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="c-group">
+                        <label for="c-message">Your Message *</label>
+                        <textarea id="c-message" rows="4" placeholder="Type your message or question here..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="c-submit-btn">
+                        <i class="fa-solid fa-paper-plane"></i> Send Message
+                    </button>
+
+                    <p id="c-feedback" class="c-feedback"></p>
+                </form>
+            </div>
+
+            <!-- Right: Embedded Map of Ekangarsarai, Nalanda -->
+            <div class="contact-map-box">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3609.2594532105095!2d85.2305073!3d25.228184799999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f2bf75795418ef%3A0x9f51509e4d05743b!2sS.S.ACADEMY!5e0!3m2!1sen!2sin!4v1798808716362!5m2!1sen!2sin"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin">
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="logo.jpg" alt="SS Academy Logo" class="footer-logo">
+                <p>
+                    SS Academy is a premier full-time Government school in Ekangarsarai, preparing boys from Grades
+                    IX<sup>th</sup> to XII<sup>th</sup> for higher education and leadership.
+                </p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <div class="links-columns">
+                    <ul>
+                        <li><a href="index.html"><i class="fa-solid fa-caret-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fa-solid fa-caret-right"></i> About School</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Results</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Curriculum</a></li>
+                        <li><a href="admission.html"><i class="fa-solid fa-caret-right"></i> Admissions</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Heritage Campus</a></li>
+                        <li><a href="faculty.html"><i class="fa-solid fa-caret-right"></i> Faculty</a></li>
+                        <li><a href="gallery.html"><i class="fa-solid fa-caret-right"></i> Photo Gallery</a></li>
+                    </ul>
+                    <ul>
+                        <li><a href="admission.html"><i class="fa-solid fa-caret-right"></i> Admission Enquiry</a></li>
+                        <li><a href="admission.html"><i class="fa-solid fa-caret-right"></i> Register Online</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Fee Structure</a></li>
+                        <li><a href="news.html"><i class="fa-solid fa-caret-right"></i> News &amp; Events</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Alumni</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Mandatory Disclosure</a></li>
+                        <li><a href="contact.html"><i class="fa-solid fa-caret-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Information</h3>
+                <p class="school-title">SS ACADEMY <i class="fa-solid fa-location-dot"></i></p>
+                <p>Ekangarsarai - 801301</p>
+                <p>Nalanda, Bihar, India</p>
+                <p class="footer-email">info@ssacademyekangarsarai.edu.in <i class="fa-solid fa-envelope"></i></p>
+
+                <div class="footer-cta">
+                    <a href="tel:+910000000000" class="pill-btn">
+                        <i class="fa-solid fa-mobile-screen-button"></i> +91 00000-00000
+                    </a>
+                    <a href="admission.html" class="pill-btn apply-pill">
+                        APPLY NOW
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; Copyright 2027 SS Academy, Ekangarsarai | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script>
+
+ // 1. Mobile Navbar Toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const navbar = document.getElementById('navbar');
+        menuToggle.addEventListener('click', () => {
+            navbar.classList.toggle('active');
+        });
+        // 2. Auto-Highlight Current Page in Navbar
+        const currentPage = window.location.pathname.split("/").pop() || "index.html";
+        document.querySelectorAll(".navbar a").forEach(link => {
+            link.classList.remove("active");
+            if (link.getAttribute("href") === currentPage) {
+                link.classList.add("active");
+            }
+        });
+
+
+
+
+
+        // const menuToggle = document.getElementById('menu-toggle');
+        // const navbar = document.getElementById('navbar');
+        // menuToggle.addEventListener('click', () => {
+        //     navbar.classList.toggle('active');
+        // });
+
+        const cPhone = document.getElementById('c-phone');
+        cPhone.addEventListener('input', () => {
+            cPhone.value = cPhone.value.replace(/[^0-9]/g, '');
+        });
+
+        document.getElementById('contact-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const feedback = document.getElementById('c-feedback');
+            feedback.textContent = "Thank you! Your message has been sent to SS Academy, Ekangarsarai.";
+            this.reset();
+        });
+
+
+
+    </script>
+</body>
+
+</html>

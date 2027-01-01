@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About School | SS Academy Ekangarsarai</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="faculty.css">
+    <style>
+       
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="nav">
+        <a href="index.html" class="logo-box">
+            <img src="logo.jpg" alt="SS Academy Logo">
+            <div class="logo-text">
+                <span class="school-name">SS ACADEMY</span>
+                <span class="school-sub">Ekangarsarai</span>
+            </div>
+        </a>
+
+        <div class="navbar" id="navbar">
+            <a href="index.html">HOME</a>
+            <a href="about.html" class="active">ABOUT SCHOOL</a>
+            <a href="admission.html">ADMISSION</a>
+            <a href="news.html">NEWS & EVENT</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="faculty.html">FACULTY</a>
+        </div>
+
+        <div class="btni">
+            <button class="btn" onclick="window.location.href='admission.html'">Apply Now</button>
+            <p id="menu-toggle"><i class="fa-solid fa-bars"></i></p>
+        </div>
+    </nav>
+<!-- Page Header Banner -->
+<header class="fac-header">
+    <span class="fac-badge">Our Educators</span>
+    <h1>Meet Our Faculty</h1>
+    <p>Dedicated, Qualified &amp; Experienced Mentors Guiding Grades IX<sup>th</sup> to XII<sup>th</sup></p>
+</header>
+
+<!-- Main Faculty Section -->
+<section class="fac-section">
+    <!-- Principal Spotlight Card -->
+    <div class="principal-card">
+        <div class="principal-img">
+            <img src="photo/download (6).jpg" alt="Principal of SS Academy">
+        </div>
+        <div class="principal-info">
+            <span class="role-tag">Principal's Message</span>
+            <h2>Dr. R. K. Sharma</h2>
+            <p class="qual">M.Sc., B.Ed., Ph.D. | 25+ Years in Education</p>
+            <p class="bio">
+                "At SS Academy, Ekangarsarai, our faculty is committed not only to academic excellence in board examinations, but to nurturing disciplined, curious, and ethical young men who contribute proudly to society."
+            </p>
+        </div>
+    </div>
+
+    <!-- Department Filter Buttons -->
+    <div class="fac-filters">
+        <button class="f-btn active" data-dept="all">All Departments</button>
+        <button class="f-btn" data-dept="science">Science</button>
+        <button class="f-btn" data-dept="commerce">Commerce</button>
+        <button class="f-btn" data-dept="arts">Arts &amp; Languages</button>
+    </div>
+
+      <!-- Faculty Cards Grid -->
+    <div class="fac-grid">
+        <!-- Teacher 1 -->
+        <div class="fac-card" data-dept="science">
+            <div class="fac-avatar">
+                <img src="photo/download (1).jpg" alt="Prof. A. K. Verma">
+            </div>
+            <span class="dept-badge science">Science</span>
+            <h3>Prof. A. K. Verma</h3>
+            <p class="designation">Senior PGT – Physics</p>
+            <p class="degree">M.Sc. (Physics), B.Ed.</p>
+            <p class="exp"><i class="fa-solid fa-briefcase"></i> 18 Years Experience</p>
+        </div>
+
+        <!-- Teacher 2 -->
+        <div class="fac-card" data-dept="science">
+            <div class="fac-avatar">
+                <img src="photo/download (2).jpg" alt="Prof. S. N. Prasad">
+            </div>
+            <span class="dept-badge science">Science</span>
+            <h3>Prof. S. N. Prasad</h3>
+            <p class="designation">Senior PGT – Chemistry</p>
+            <p class="degree">M.Sc. (Chemistry), B.Ed.</p>
+            <p class="exp"><i class="fa-solid fa-briefcase"></i> 15 Years Experience</p>
+        </div>
+
+        <!-- Teacher 3 -->
+        <div class="fac-card" data-dept="science">
+            <div class="fac-avatar">
+                <img src="photo/download (3).jpg" alt="Prof. M. K. Sinha">
+            </div>
+            <span class="dept-badge science">Science</span>
+            <h3>Prof. M. K. Sinha</h3>
+            <p class="designation">PGT – Mathematics</p>
+            <p class="degree">M.Sc. (Mathematics), B.Ed.</p>
+            <p class="exp"><i class="fa-solid fa-briefcase"></i> 14 Years Experience</p>
+        </div>
+
+        <!-- Teacher 4 -->
+        <div class="fac-card" data-dept="commerce">
+            <div class="fac-avatar">
+                <img src="photo/download (4).jpg" alt="Prof. R. P. Gupta">
+            </div>
+            <span class="dept-badge commerce">Commerce</span>
+            <h3>Prof. R. P. Gupta</h3>
+            <p class="designation">Head of Department – Commerce</p>
+            <p class="degree">M.Com., B.Ed.</p>
+            <p class="exp"><i class="fa-solid fa-briefcase"></i> 16 Years Experience</p>
+        </div>
+
+        <!-- Teacher 5 -->
+        <div class="fac-card" data-dept="arts">
+            <div class="fac-avatar">
+                <img src="photo/download (5).jpg" alt="Prof. B. K. Singh">
+            </div>
+            <span class="dept-badge arts">Arts &amp; Humanities</span>
+            <h3>Prof. B. K. Singh</h3>
+            <p class="designation">PGT – History &amp; Political Science</p>
+            <p class="degree">M.A. (History), B.Ed.</p>
+            <p class="exp"><i class="fa-solid fa-briefcase"></i> 19 Years Experience</p>
+        </div>
+
+        <!-- Teacher 6 -->
+        <div class="fac-card" data-dept="arts">
+            <div class="fac-avatar">
+                <img src="photo/download (7).jpg" alt="Prof. D. K. Jha">
+            </div>
+            <span class="dept-badge arts">Languages</span>
+            <h3>Prof. D. K. Jha</h3>
+            <p class="designation">PGT – English &amp; Hindi Literature</p>
+            <p class="degree">M.A. (English), B.Ed.</p>
+            <p class="exp"><i class="fa-solid fa-briefcase"></i> 12 Years Experience</p>
+        </div>
+    </div>
+
+
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="logo.jpg" alt="SS Academy Logo" class="footer-logo">
+                <p>
+                    SS Academy is a premier full-time Government school in Ekangarsarai, preparing boys from Grades IX<sup>th</sup> to XII<sup>th</sup> for higher education and leadership.
+                </p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <div class="links-columns">
+                    <ul>
+                        <li><a href="index.html"><i class="fa-solid fa-caret-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fa-solid fa-caret-right"></i> About School</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Results</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Curriculum</a></li>
+                        <li><a href="admission.html"><i class="fa-solid fa-caret-right"></i> Admissions</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Heritage Campus</a></li>
+                        <li><a href="faculty.html"><i class="fa-solid fa-caret-right"></i> Faculty</a></li>
+                        <li><a href="gallery.html"><i class="fa-solid fa-caret-right"></i> Photo Gallery</a></li>
+                    </ul>
+                    <ul>
+                        <li><a href="admission.html"><i class="fa-solid fa-caret-right"></i> Admission Enquiry</a></li>
+                        <li><a href="admission.html"><i class="fa-solid fa-caret-right"></i> Register Online</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Fee Structure</a></li>
+                        <li><a href="news.html"><i class="fa-solid fa-caret-right"></i> News &amp; Events</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Alumni</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Mandatory Disclosure</a></li>
+                        <li><a href="contact.html"><i class="fa-solid fa-caret-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Information</h3>
+                <p class="school-title">SS ACADEMY <i class="fa-solid fa-location-dot"></i></p>
+                <p>Ekangarsarai - 801301</p>
+                <p>Nalanda, Bihar, India</p>
+                <p class="footer-email">info@ssacademyekangarsarai.edu.in <i class="fa-solid fa-envelope"></i></p>
+
+                <div class="footer-cta">
+                    <a href="tel:+910000000000" class="pill-btn">
+                        <i class="fa-solid fa-mobile-screen-button"></i> +91 00000-00000
+                    </a>
+                    <a href="admission.html" class="pill-btn apply-pill">
+                        APPLY NOW
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; Copyright 2027 SS Academy, Ekangarsarai | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    
+ 
+
+
+
+
+
+
+
+    
+        <script>
+
+            
+          const menuToggle = document.getElementById('menu-toggle');
+        const navbar = document.getElementById('navbar');
+
+        menuToggle.addEventListener('click', () => {
+            navbar.classList.toggle('active');
+        });
+        // hilight the current page
+
+       const currentPage = window.location.pathname.split("/").pop() || "index.html";
+        document.querySelectorAll(".navbar a").forEach(link => {
+            link.classList.remove("active");
+            if (link.getAttribute("href") === currentPage) {
+                link.classList.add("active");
+            }
+        });
+    const deptButtons = document.querySelectorAll('.f-btn');
+    const facCards = document.querySelectorAll('.fac-card');
+
+    deptButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            deptButtons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const selectedDept = btn.getAttribute('data-dept');
+
+            facCards.forEach(card => {
+                if (selectedDept === 'all' || card.getAttribute('data-dept') === selectedDept) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions 2027–28 | SS Academy Ekangarsarai</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Main Shared CSS (Navbar & Footer) -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Admission Page Specific CSS -->
+    <link rel="stylesheet" href="admissionstyle.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="nav">
+        <a href="index.html" class="logo-box">
+            <img src="logo.jpg" alt="SS Academy Logo">
+            <div class="logo-text">
+                <span class="school-name">SS ACADEMY</span>
+                <span class="school-sub">Ekangarsarai</span>
+            </div>
+        </a>
+
+        <div class="navbar" id="navbar">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT SCHOOL</a>
+            <a href="admission.html" class="active">ADMISSION</a>
+            <a href="news.html">NEWS &amp; EVENT</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="faculty.html">FACULTY</a>
+        </div>
+
+        <div class="btni">
+            <button class="btn"
+                onclick="document.getElementById('admission-form').scrollIntoView({behavior: 'smooth'})">Apply
+                Now</button>
+            <p id="menu-toggle"><i class="fa-solid fa-bars"></i></p>
+        </div>
+    </nav>
+
+    <!-- Page Header Banner -->
+    <header class="adm-header">
+        <span class="adm-badge">Session 2027–2028</span>
+        <h1>Admissions Open</h1>
+        <p>Join an 83-Year Legacy of Academic Excellence — Grades IX<sup>th</sup> to XII<sup>th</sup></p>
+    </header>
+
+    <!-- Main Admission Section -->
+    <section class="adm-section">
+        <div class="adm-grid">
+            <!-- Left Column: Process & Document Checklist -->
+            <div class="adm-info">
+                <h2>Admission Process</h2>
+                <p class="adm-intro">
+                    Applications are invited from eligible male students seeking admission to <strong>Class
+                        IX<sup>th</sup></strong> and <strong>Class XI<sup>th</sup> (Science, Arts &amp;
+                        Commerce)</strong> at SS Academy, Ekangarsarai.
+                </p>
+
+                <div class="adm-steps">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <div class="step-text">
+                            <h4>Online Registration</h4>
+                            <p>Submit the admission enquiry form on this page with accurate academic details.</p>
+                        </div>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <div class="step-text">
+                            <h4>Document Verification</h4>
+                            <p>Visit the school office with original mark sheets, Transfer Certificate (TC), and Aadhaar
+                                card.</p>
+                        </div>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <div class="step-text">
+                            <h4>Fee Submission &amp; Enrollment</h4>
+                            <p>Complete admission formalities at the administrative counter to confirm your seat.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Required Documents Box -->
+                <div class="doc-checklist">
+                    <h3><i class="fa-solid fa-folder-open"></i> Required Documents</h3>
+                    <ul>
+                        <li><i class="fa-solid fa-circle-check"></i> Previous Class Mark Sheet &amp; Admit Card</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Original School Leaving / Transfer Certificate (TC)
+                        </li>
+                        <li><i class="fa-solid fa-circle-check"></i> Student's Aadhaar Card &amp; Birth Certificate</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Caste / Income Certificate (if applicable)</li>
+                        <li><i class="fa-solid fa-circle-check"></i> 4 Recent Passport-Size Color Photographs</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Right Column: Online Admission Form -->
+            <div class="adm-form-wrapper">
+                <h2>Online Admission Form</h2>
+                <p class="form-sub">Fill in the details below. Fields marked with * are required.</p>
+
+                <form id="admission-form" novalidate>
+                    <div class="form-group">
+                        <label for="student-name">Student's Full Name *</label>
+                        <input type="text" id="student-name" placeholder="e.g., Rahul Kumar" required>
+                        <small class="error-msg"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="father-name">Father's / Guardian's Name *</label>
+                        <input type="text" id="father-name" placeholder="e.g., Rajesh Kumar" required>
+                        <small class="error-msg"></small>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="grade">Select Class / Stream *</label>
+                            <select id="grade" required>
+                                <option value="">-- Choose Class --</option>
+                                <option value="Class IXth">Class IXth (General)</option>
+                                <option value="Class XIth - Science">Class XIth (Science)</option>
+                                <option value="Class XIth - Commerce">Class XIth (Commerce)</option>
+                                <option value="Class XIth - Arts">Class XIth (Arts)</option>
+                            </select>
+                            <small class="error-msg"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dob">Date of Birth *</label>
+                            <input type="date" id="dob" required>
+                            <small class="error-msg"></small>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Mobile Number *</label>
+                            <input type="tel" id="phone" placeholder="10-digit mobile number" maxlength="10" required>
+                            <small class="error-msg"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="marks">Previous Class % / Marks</label>
+                            <input type="text" id="marks" placeholder="e.g., 78%">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="prev-school">Previous School Name *</label>
+                        <input type="text" id="prev-school" placeholder="Enter last school attended" required>
+                        <small class="error-msg"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Full Residential Address *</label>
+                        <textarea id="address" rows="3" placeholder="Village/Mohalla, Post, Ekangarsarai, Nalanda..."
+                            required></textarea>
+                        <small class="error-msg"></small>
+                    </div>
+
+                    <button type="submit" class="adm-submit-btn">
+                        <i class="fa-solid fa-paper-plane"></i> Submit Application
+                    </button>
+                </form>
+
+                <!-- Confirmation Receipt Box (Hidden until submitted) -->
+                <div id="receipt-box" class="receipt-box hidden">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <h3>Application Submitted Successfully!</h3>
+                    <p>Thank you, <strong id="rec-name"></strong>. Your Registration ID is <span id="rec-id"></span>.
+                    </p>
+                    <p class="rec-note">Please note this ID and visit SS Academy, Ekangarsarai with your original
+                        documents for verification.</p>
+                    <button type="button" id="new-app-btn" class="reset-btn">Submit Another Application</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="logo.jpg" alt="SS Academy Logo" class="footer-logo">
+                <p>
+                    SS Academy is a premier full-time Government school in Ekangarsarai, preparing boys from Grades
+                    IX<sup>th</sup> to XII<sup>th</sup> for higher education and leadership.
+                </p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <div class="links-columns">
+                    <ul>
+                        <li><a href="index.html"><i class="fa-solid fa-caret-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fa-solid fa-caret-right"></i> About School</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Results</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Curriculum</a></li>
+                        <li><a href="admission.html"><i class="fa-solid fa-caret-right"></i> Admissions</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Heritage Campus</a></li>
+                        <li><a href="faculty.html"><i class="fa-solid fa-caret-right"></i> Faculty</a></li>
+                        <li><a href="gallery.html"><i class="fa-solid fa-caret-right"></i> Photo Gallery</a></li>
+                    </ul>
+                    <ul>
+                        <li><a href="admission.html"><i class="fa-solid fa-caret-right"></i> Admission Enquiry</a></li>
+                        <li><a href="admission.html"><i class="fa-solid fa-caret-right"></i> Register Online</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Fee Structure</a></li>
+                        <li><a href="news.html"><i class="fa-solid fa-caret-right"></i> News &amp; Events</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Alumni</a></li>
+                        <li><a href="#"><i class="fa-solid fa-caret-right"></i> Mandatory Disclosure</a></li>
+                        <li><a href="contact.html"><i class="fa-solid fa-caret-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Information</h3>
+                <p class="school-title">SS ACADEMY <i class="fa-solid fa-location-dot"></i></p>
+                <p>Ekangarsarai - 801301</p>
+                <p>Nalanda, Bihar, India</p>
+                <p class="footer-email">info@ssacademyekangarsarai.edu.in <i class="fa-solid fa-envelope"></i></p>
+
+                <div class="footer-cta">
+                    <a href="tel:+910000000000" class="pill-btn">
+                        <i class="fa-solid fa-mobile-screen-button"></i> +91 00000-00000
+                    </a>
+                    <a href="admission.html" class="pill-btn apply-pill">
+                        APPLY NOW
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; Copyright 2027 SS Academy, Ekangarsarai | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        // 1. Mobile Navbar Toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const navbar = document.getElementById('navbar');
+        menuToggle.addEventListener('click', () => {
+            navbar.classList.toggle('active');
+        });
+        // 2. Auto-Highlight Current Page in Navbar
+        const currentPage = window.location.pathname.split("/").pop() || "index.html";
+        document.querySelectorAll(".navbar a").forEach(link => {
+            link.classList.remove("active");
+            if (link.getAttribute("href") === currentPage) {
+                link.classList.add("active");
+            }
+        });
+        // 3. Form Validation & Registration Receipt Generation
+        const admissionForm = document.getElementById('admission-form');
+        const receiptBox = document.getElementById('receipt-box');
+        const recName = document.getElementById('rec-name');
+        const recId = document.getElementById('rec-id');
+        const newAppBtn = document.getElementById('new-app-btn');
+        // Restrict phone input to numbers only
+        const phoneInput = document.getElementById('phone');
+        phoneInput.addEventListener('input', () => {
+            phoneInput.value = phoneInput.value.replace(/[^0-9]/g, '');
+        });
+        function setError(input, message) {
+            const formGroup = input.parentElement;
+            const errorDisplay = formGroup.querySelector('.error-msg');
+            if (message) {
+                formGroup.classList.add('invalid');
+                if (errorDisplay) errorDisplay.textContent = message;
+            } else {
+                formGroup.classList.remove('invalid');
+                if (errorDisplay) errorDisplay.textContent = '';
+            }
+        }
+        admissionForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            let isValid = true;
+            const studentName = document.getElementById('student-name');
+            const fatherName = document.getElementById('father-name');
+            const grade = document.getElementById('grade');
+            const dob = document.getElementById('dob');
+            const prevSchool = document.getElementById('prev-school');
+            const address = document.getElementById('address');
+            if (studentName.value.trim().length < 2) {
+                setError(studentName, "Please enter the student's full name.");
+                isValid = false;
+            } else {
+                setError(studentName, "");
+            }
+            if (fatherName.value.trim().length < 2) {
+                setError(fatherName, "Please enter father's or guardian's name.");
+                isValid = false;
+            } else {
+                setError(fatherName, "");
+            }
+            if (grade.value === "") {
+                setError(grade, "Please select a class or stream.");
+                isValid = false;
+            } else {
+                setError(grade, "");
+            }
+            if (dob.value === "") {
+                setError(dob, "Please select date of birth.");
+                isValid = false;
+            } else {
+                setError(dob, "");
+            }
+            if (phoneInput.value.trim().length !== 10) {
+                setError(phoneInput, "Enter a valid 10-digit mobile number.");
+                isValid = false;
+            } else {
+                setError(phoneInput, "");
+            }
+            if (prevSchool.value.trim() === "") {
+                setError(prevSchool, "Please enter the previous school name.");
+                isValid = false;
+            } else {
+                setError(prevSchool, "");
+            }
+            if (address.value.trim() === "") {
+                setError(address, "Please enter your residential address.");
+                isValid = false;
+            } else {
+                setError(address, "");
+            }
+            if (isValid) {
+                const randomCode = Math.floor(1000 + Math.random() * 9000);
+                recName.textContent = studentName.value.trim();
+                recId.textContent = SSA - 2027 - $`{ randomCode }`;
+                admissionForm.style.display = 'none';
+                receiptBox.classList.remove('hidden');
+            }
+        });
+        // Reset form to submit another application
+        newAppBtn.addEventListener('click', () => {
+            admissionForm.reset();
+            admissionForm.style.display = 'block';
+            receiptBox.classList.add('hidden');
+        });
+    </script>
+</body>
+
+</html>

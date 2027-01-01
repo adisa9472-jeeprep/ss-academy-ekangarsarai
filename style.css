@@ -1,0 +1,702 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+:root {
+    --bg-color1: rgb(67, 28, 146);
+    --bg-color2: linear-gradient(120deg, rgb(167, 10, 10), rgb(70, 11, 40));
+    --bg-color3: rgba(66, 28, 142, 0.841);
+    --btn-color: rgb(8, 9, 41);
+    --txt-color: rgb(234, 225, 225);
+    --accent-color: #fff200;
+}
+
+/* Navbar */
+.nav {
+    position: relative;
+    width: 100%;
+    height: 70px;
+    background: var(--bg-color2);
+    padding: 0 40px;
+    color: var(--txt-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    z-index: 200;
+}
+
+/* Logo + School Heading */
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.logo-box img {
+    height: 48px;
+    width: 48px;
+    object-fit: cover;
+    display: block;
+    background-color: rgb(101, 33, 6);
+    border-radius: 50%;
+    border: 2px solid var(--accent-color);
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+}
+
+.school-name {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--accent-color);
+    letter-spacing: 0.5px;
+}
+
+.school-sub {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--txt-color);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Navigation Links */
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar a {
+    position: relative;
+    text-decoration: none;
+    color: var(--txt-color);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    padding-bottom: 4px;
+    white-space: nowrap;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--accent-color);
+    transition: width 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--accent-color);
+    transform: translateY(-2px);
+}
+
+.navbar a:hover::after,
+.navbar a.active::after {
+    width: 100%;
+}
+
+/* Apply Button & Hamburger Icon */
+.btni {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.btn {
+    padding: 8px 18px;
+    background: rgba(255, 242, 0, 0.12);
+    color: var(--accent-color);
+    font-weight: bold;
+    border-radius: 6px;
+    border: 1px solid var(--accent-color);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: var(--accent-color);
+    color: rgb(70, 11, 40);
+    box-shadow: 0 0 10px rgba(255, 242, 0, 0.4);
+}
+
+.btn:active {
+    background-color: rgb(65, 20, 20);
+    color: var(--txt-color);
+    border-color: rgb(65, 20, 20);
+}
+
+.nav p i {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--accent-color);
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 70px);
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    background-color: rgb(45, 8, 25);
+    color: var(--txt-color);
+}
+
+.hero-slides {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    /* background: center; */
+    /* background-repeat: no-repeat; */
+    background-position: center;
+    transform: scale(1.12);
+    background-color: rgb(45, 8, 25);
+    opacity: 0;
+     z-index: 1;
+    transition: opacity 1.2s ease-in-out, transform 5s ease-out;
+}
+
+.slide.active {
+    opacity: 1;
+     transform: scale(1);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(70, 11, 40, 0.55), rgba(20, 5, 15, 0.6));
+    z-index: 2;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    max-width: 800px;
+    padding: 0 24px;
+}
+
+.hero-badge {
+    display: inline-block;
+    padding: 6px 16px;
+    margin-bottom: 18px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #ffffff;
+    background: rgba(255, 242, 0, 0.15);
+    border: 1px solid var(--accent-color);
+    border-radius: 50px;
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    line-height: 1.2;
+    margin-bottom: 18px;
+    color: #ffffff;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #f0e6e6;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.hero-btn {
+    padding: 12px 28px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.hero-btn.primary {
+    background-color: var(--accent-color);
+    color: rgb(70, 11, 40);
+    border: 2px solid var(--accent-color);
+}
+
+.hero-btn.primary:hover {
+    background-color: transparent;
+    color: var(--accent-color);
+}
+
+.hero-btn.secondary {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
+
+.hero-btn.secondary:hover {
+    background-color: #ffffff;
+    color: rgb(70, 11, 40);
+}
+
+/* Bottom Navigation Dots */
+.hero-dots {
+    position: absolute;
+    bottom: 22px;
+    z-index: 3;
+    display: flex;
+    gap: 10px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.45);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.dot.active {
+    width: 26px;
+    border-radius: 10px;
+    background: var(--accent-color);
+}
+
+/* Mobile & Tablet Responsive Design */
+@media (max-width: 960px) {
+    .nav {
+        padding: 0 22px;
+    }
+
+    .navbar {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: rgba(70, 11, 40, 0.96);
+        padding: 20px 0;
+        gap: 18px;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+        z-index: 100;
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    .btn {
+        display: none;
+    }
+
+    .nav p i {
+        display: block;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 0.98rem;
+    }
+}
+/* marquee */
+/* Marquee Announcement Bar */
+.marquee-bar {
+    width: 100%;
+    height: 36px;
+    background-color: rgb(45, 8, 25);
+    border-top: 1px solid rgba(255, 242, 0, 0.35);
+    border-bottom: 1px solid rgba(255, 242, 0, 0.35);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 150;
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: scroll-marquee 24s linear infinite;
+}
+
+/* Pauses scrolling when hovered so users can click Apply Now */
+.marquee-bar:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+.marquee-track span {
+    color: var(--txt-color);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    padding-right: 60px;
+    white-space: nowrap;
+}
+
+.marquee-track i {
+    color: var(--accent-color);
+    margin-right: 6px;
+}
+
+.marquee-track a {
+    color: var(--accent-color);
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+@keyframes scroll-marquee {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+.lagacy {
+    font-size: 70px;       /* Added 'px' unit so the font size applies */
+    text-align: center;    /* Centers the text inside the full-width h1 */
+    color: rgb(72, 19, 44); /* Optional: matches your school's maroon theme */
+    margin-top: 40px;
+}
+.para {
+    text-align: center;
+    max-width: 750px;
+    margin: 15px auto;     /* 'margin: auto' works here because max-width shrinks the box */
+    line-height: 1.6;
+    font-size: large;
+}
+/* for home page grid */
+/* 4x2 Checkerboard Stats & Photo Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 100%;
+    margin-top: 40px;
+}
+
+.stat-box,
+.stat-img {
+    height: 300px;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Colored Stat Tiles */
+.stat-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    color: #1e1e1e;
+    transition: transform 0.3s ease;
+}
+
+.stat-box.yellow {
+    background-color: #f9c835; /* Warm golden yellow from reference */
+}
+
+.stat-box.orange {
+    background-color: #f28544; /* Warm sunset orange from reference */
+}
+
+.stat-box i {
+    font-size: 2.8rem;
+    margin-bottom: 16px;
+    color: #222222;
+}
+
+.stat-box h2 {
+    font-size: 2.3rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+    color: #1a1a1a;
+}
+
+.stat-box p {
+    font-size: 1rem;
+    font-style: italic;
+    font-weight: 600;
+    color: #2a2a2a;
+}
+
+/* Photo Tiles */
+.stat-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.stat-img:hover img {
+    transform: scale(1.06); /* Subtle zoom on hover */
+}
+
+/* Tablet View: 2 Columns */
+@media (max-width: 960px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile View: 1 Column */
+@media (max-width: 560px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-box,
+    .stat-img {
+        height: 250px;
+    }
+}
+
+/* footer */
+/* Footer Section */
+.footer {
+    background-color: #3f1810; /* Deep warm maroon-brown matching reference */
+    color: #e6d7d3;
+    font-size: 0.9rem;
+    position: relative;
+}
+
+.footer-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: grid;
+    grid-template-columns: 1.1fr 1.4fr 1fr;
+    gap: 40px;
+}
+
+/* Left Highlighted Brand Column */
+.footer-brand {
+    background-color: #4d2219; /* Slightly lighter vertical panel */
+    padding: 45px 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-logo {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--accent-color);
+    margin-bottom: 18px;
+}
+
+.footer-brand p {
+    font-size: 0.86rem;
+    line-height: 1.65;
+    color: #dfd0cc;
+    margin-bottom: 22px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 18px;
+}
+
+.footer-socials a {
+    color: #ffffff;
+    font-size: 1.15rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: #e85a2a;
+    transform: translateY(-2px);
+}
+
+/* Middle Quick Links */
+.footer-links {
+    padding: 45px 0;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    font-size: 1.25rem;
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.links-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.links-columns ul {
+    list-style: none;
+}
+
+.links-columns li {
+    margin-bottom: 10px;
+}
+
+.links-columns a {
+    color: #dfd0cc;
+    text-decoration: none;
+    font-size: 0.88rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.links-columns a i {
+    font-size: 0.75rem;
+    color: #e85a2a;
+}
+
+.links-columns a:hover {
+    color: var(--accent-color);
+    transform: translateX(4px);
+}
+
+/* Right Contact Information */
+.footer-contact {
+    padding: 45px 0;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.footer-contact p {
+    line-height: 1.7;
+    font-size: 0.88rem;
+    color: #dfd0cc;
+}
+
+.footer-contact .school-title {
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.footer-contact .footer-email {
+    margin-top: 8px;
+}
+
+.footer-contact i {
+    margin-left: 6px;
+    color: #e85a2a;
+}
+
+/* Orange Pill Buttons */
+.footer-cta {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.pill-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 24px;
+    background-color: #e85a2a;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.pill-btn i {
+    color: #ffffff;
+    margin: 0;
+}
+
+.pill-btn:hover {
+    background-color: #ff6e3d;
+    transform: translateY(-2px);
+}
+
+.apply-pill {
+    padding: 10px 32px;
+    letter-spacing: 0.8px;
+}
+
+/* Bottom Copyright Bar */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    text-align: center;
+    padding: 16px 20px;
+    font-size: 0.8rem;
+    color: #cbb8b3;
+}
+
+/* Tablet & Mobile Responsive Layout */
+@media (max-width: 960px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        padding: 0 24px;
+        gap: 10px;
+    }
+
+    .footer-brand {
+        margin-top: 30px;
+        border-radius: 8px;
+    }
+
+    .footer-links,
+    .footer-contact {
+        padding: 25px 0;
+    }
+
+    .footer-contact,
+    .footer-cta {
+        text-align: left;
+        align-items: flex-start;
+    }
+}
